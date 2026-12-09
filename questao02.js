@@ -1,3 +1,5 @@
+//Usei da I.A. para responder, mas busquei entender os códigos e como funciona, apesar do tempo corrido
+
 class ContaBancaria {
     constructor(titular, saldo) {
         this.titular = titular;

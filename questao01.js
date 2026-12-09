@@ -1,3 +1,5 @@
+//* "não me dê a resposta, mas me diga como devo fazer essa questão: 'código'"
+
 class Produto {
     constructor(nome, preco){ // criar um constructor é um método de receber informações
         this.nome = nome // ao criar a propriedade, o valor vai receber pelo constructor

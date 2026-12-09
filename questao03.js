@@ -1,3 +1,4 @@
+// Usei da I.A. para responder, mas busquei entender os códigos e como funciona, apesar do tempo corrido
 
 class Aluno {
     constructor(nome, notas) {
